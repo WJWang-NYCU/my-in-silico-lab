@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>My In Silico Laboratory</title><style>
+:root{font-family:Inter,-apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:#1b302e;background:#f4f7f5;font-size:16px;--teal:#207b69;--dark:#143b35;--line:#d9e4de;--muted:#647872;--blue:#567d9a;--amber:#de9e62}*{box-sizing:border-box}body{margin:0}button,input,a{font:inherit}a{color:var(--teal);text-underline-offset:3px}button,a,input{outline-offset:4px}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--teal)}html{scroll-behavior:smooth}.skip{position:absolute;top:-100px;left:15px;background:white;padding:8px}.skip:focus{top:8px}header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.nav-inner{max-width:1250px;padding:13px 28px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{display:flex;gap:11px;align-items:center;color:#163e36;text-decoration:none;font-size:15px;letter-spacing:-.02em}.mark{width:27px;height:27px;border-radius:50%;background:#206c5b;position:relative;display:block;flex:none}.mark span{position:absolute;width:6px;height:6px;background:#c3eadd;border-radius:50%;left:7px;top:5px}.mark span:nth-child(2){left:14px;top:10px}.mark span:nth-child(3){left:6px;top:16px}.mark span:nth-child(4){width:4px;height:4px;left:17px;top:18px}.nav-inner nav{display:flex;gap:25px}.nav-inner nav a{font-size:14px;font-weight:650;text-decoration:none;color:var(--muted)}.nav-inner nav a:hover{color:var(--teal)}main{max-width:1250px;margin:auto;padding:28px 28px 0}.hero{background:#153c35;color:#eaf4ee;border-radius:18px;display:grid;grid-template-columns:1.03fr .97fr;gap:32px;align-items:center;padding:44px 38px}.kicker{font-size:12px;letter-spacing:.105em;font-weight:700;text-transform:uppercase;color:#afcebf;line-height:1.5}.kicker.green{color:var(--teal)}h1{font-size:clamp(42px,5.6vw,76px);letter-spacing:-.055em;line-height:1.01;margin:14px 0 15px;font-weight:690}h1 span{color:#95cfb3}.subtitle{font-weight:600;font-size:19px;line-height:1.45;color:#d9efe3;margin:0 0 12px}.hero-copy>p:not(.subtitle){font-size:16px;color:#c1dcd0;line-height:1.75;margin:0 0 24px}.primary,.secondary{display:inline-flex;align-items:center;justify-content:center;border-radius:8px;font-size:15px;font-weight:650;min-height:42px;padding:10px 15px;text-decoration:none;cursor:pointer}.primary{background:#dcf3e6;color:#144638}.primary:hover{background:#fff}.hero-figure{background:#1b4840;border:1px solid #35685a;border-radius:14px;padding:18px 16px 12px;min-width:0}.figure-header{display:flex;justify-content:space-between;font-weight:600;font-size:15px;gap:8px;align-items:center}.subtle{font-size:12px;color:#a1c9b8}.hero-figure canvas{display:block;width:100%;height:225px}.hero-figure p{font-size:13px;color:#c2dfd0;line-height:1.6;margin:3px 0}.section{padding:38px 0 0;scroll-margin-top:65px}.section-top{margin:0 0 18px}.section-top h2{font-size:clamp(27px,3vw,36px);line-height:1.14;margin:7px 0 9px;letter-spacing:-.035em}.section-top p{font-size:16px;line-height:1.7;color:var(--muted);margin:0}.lab-layout{display:grid;grid-template-columns:315px minmax(0,1fr);gap:16px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:23px;min-width:0}.panel h3{font-size:19px;letter-spacing:-.02em;margin:0 0 15px}.control{margin-bottom:20px}.control label{display:flex;justify-content:space-between;gap:6px;font-size:14px;font-weight:650;line-height:1.45}.control output{color:var(--teal);font-variant-numeric:tabular-nums;white-space:nowrap}.control input{accent-color:var(--teal);width:100%;margin:10px 0 3px;display:block;cursor:pointer}.range-label{display:flex;justify-content:space-between;color:var(--muted);font-size:12px}.buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}.secondary{background:#eef4f0;color:var(--dark);border:1px solid var(--line);padding:8px;white-space:nowrap}.secondary:hover{background:#ddece4}.note{font-size:14px;line-height:1.7;color:var(--muted);margin-top:18px}.panel-top{display:flex;justify-content:space-between;gap:8px;align-items:start}.tag{border:1px solid var(--line);border-radius:99px;padding:5px 10px;font-size:12px;color:var(--muted);white-space:nowrap}.tablist{display:flex;gap:5px;overflow:auto;padding:4px 1px 7px;margin-bottom:6px}.tablist button{border:1px solid var(--line);background:white;color:var(--muted);border-radius:7px;padding:8px 11px;font-size:14px;white-space:nowrap;cursor:pointer}.tablist button.active{background:#e2f0e8;border-color:#b9d9c9;color:var(--dark);font-weight:650}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--muted);margin:10px 0}.legend i{display:inline-block;width:20px;height:3px;border-radius:3px;vertical-align:middle;margin-right:4px;background:var(--blue)}.legend span:nth-child(2) i{background:var(--teal)}.legend span:nth-child(3) i{background:var(--amber)}#chart{display:block;width:100%;height:330px}.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.metric{background:#f0f5f2;padding:13px;border-radius:9px;min-width:0}.metric span{display:block;color:var(--muted);font-size:13px}.metric strong{display:block;font-size:clamp(18px,2.3vw,25px);margin:5px 0;overflow-wrap:anywhere;letter-spacing:-.02em}.metric small{font-size:12px;color:var(--muted)}.caption{font-size:13px;color:var(--muted);line-height:1.6;margin:13px 0 0}.prompts{margin-top:15px}.prompts h3{margin-bottom:8px}.panel p,.panel li{line-height:1.75;font-size:16px}.prompts ol,.model-panel ul{padding-left:23px;margin:8px 0}.prompts p{margin:10px 0 0;color:var(--muted)}.biology{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.biology .panel{padding:17px}.symbol{display:flex;width:44px;height:44px;border-radius:12px;background:#e2f0e8;color:var(--teal);align-items:center;justify-content:center;font-size:26px;margin-bottom:14px}.biology h3{font-size:17px;line-height:1.35;margin:9px 0}.biology p{font-size:15px;margin:0;color:#546c64}.model-panel{display:grid;grid-template-columns:1fr 1fr;gap:28px}.formula{background:#f0f5f2;border-left:3px solid var(--teal);padding:15px 18px;border-radius:4px 8px 8px 4px;font-family:Georgia,"Cambria Math",serif;align-self:start;overflow-wrap:anywhere}.formula p{font-size:16px;line-height:1.8;margin:5px 0}.model-panel li,.model-panel p{font-size:15px}.model-panel h3{margin-bottom:7px}footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);gap:15px;margin-top:35px;padding:22px 0;font-size:13px;color:var(--muted)}footer p{margin:5px 0 0}footer strong{color:var(--dark)}
+@media(max-width:900px){.hero{padding:30px;gap:22px}.lab-layout{grid-template-columns:260px minmax(0,1fr)}.panel{padding:17px}.biology{grid-template-columns:repeat(2,1fr)}.panel-top .tag{font-size:11px}#chart{height:280px}}
+@media(max-width:680px){main{padding:15px 15px 0}.nav-inner{padding:12px 15px;flex-wrap:wrap;gap:10px}.brand{font-size:15px}.nav-inner nav{gap:18px}.nav-inner nav a{font-size:14px}.hero{display:block;padding:25px 21px}.hero-figure{margin-top:22px;padding:13px}.hero-figure canvas{height:190px}.subtitle{font-size:18px}.hero-copy>p:not(.subtitle){font-size:15px}.section{padding-top:30px;scroll-margin-top:90px}.lab-layout,.model-panel{grid-template-columns:1fr}.result{padding:15px}.control{margin-bottom:15px}.metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.metric{padding:8px}.metric span{font-size:12px}.metric strong{font-size:18px}.metric small{font-size:11px}.biology{gap:9px}.biology .panel{padding:14px}.biology .panel h3{font-size:16px}.biology .panel p{font-size:14px}.model-panel{gap:17px}footer{flex-wrap:wrap}}
+@media(max-width:370px){.brand{font-size:14px}.biology{grid-template-columns:1fr}.metrics{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#experiment">跳至實驗</a>
+<header><div class="nav-inner"><a class="brand" href="#home"><span class="mark"><span></span><span></span><span></span><span></span></span><span>My In Silico <b>Laboratory</b></span></a><nav aria-label="Navigation"><a href="#experiment">實驗</a><a href="#biology">Biology</a><a href="#model">Model</a></nav></div></header>
+<main id="home">
+<section class="hero">
+<div class="hero-copy"><div class="kicker">W. J. Wang · Personal Research Laboratory</div><h1>My In Silico<br>Laboratory<span>.</span></h1><p class="subtitle">Exploring Biology Through Mathematics and Statistics</p><p>個人的數位生物實驗室。從一個虛擬病人開始，理解生物現象背後的數學模型，再探索 population survival 及治療效果。</p><a class="primary" href="#experiment">開始第一個實驗</a></div>
+<div class="hero-figure"><div class="figure-header"><span>Tumor–immune dynamics</span><span class="subtle">Prototype</span></div><canvas id="hero-chart" role="img" aria-label="示意性 tumor trajectory"></canvas><p>以兩組相同的 diagnosis state 比較 immune killing 的影響。</p></div>
+</section>
+<section id="experiment" class="section">
+<div class="section-top"><div><div class="kicker green">EXPERIMENT 001</div><h2>Tumor Growth and Immune Response</h2><p>改變 model parameters，觀察 diagnosis 之後的細胞數變化。</p></div></div>
+<div class="lab-layout">
+<aside class="panel params"><h3>Model parameters</h3><div id="controls"></div>
+<div class="buttons"><button id="reset" class="secondary">還原預設</button><button id="download" class="secondary">下載 CSV</button></div>
+<div class="note">Control 與 treatment 均接受 growth reduction c；只有 treatment 額外接受 immune killing multiplier k。兩組使用相同 diagnosis state。</div></aside>
+<div class="panel result"><div class="panel-top"><h3>Model trajectories</h3><span class="tag">M1 · ODE</span></div>
+<div class="tablist" role="group" aria-label="選擇觀察細胞"><button data-view="T" class="active" aria-pressed="true">Tumor T</button><button data-view="I" aria-pressed="false">TIL I</button><button data-view="S" aria-pressed="false">Specific S</button><button data-view="N" aria-pressed="false">Naive N</button></div>
+<div class="legend"><span><i></i> Control</span><span><i></i> Treatment</span><span id="threshold-legend"><i></i> Death threshold</span></div>
+<canvas id="chart" role="img" aria-label="模擬細胞數隨時間變化"></canvas><div id="metrics" class="metrics" aria-live="polite"></div><p class="caption" id="chart-note">縱軸為 log₁₀(cell count)。到達 death threshold 或模型清除時停止計算，不是臨床預測。</p></div>
+</div>
+<div class="panel prompts"><h3>實驗觀察</h3><ol><li>先令 k = 1，檢查兩條 trajectory 是否一致。</li><li>提高 k 或降低 c，觀察腫瘤細胞變化，切換 T、I、S、N 比較四種細胞的 dynamics。</li><li>改變 ICI delay，觀察治療開始時間對腫瘤 dynamics 的影響。</li></ol><p>這些是個人探索的數值實驗，不預設某個療法一定優越。</p></div>
+</section>
+<section id="biology" class="section"><div class="section-top"><div><div class="kicker green">BIOLOGY</div><h2>四個生物變數</h2><p>先掌握 biological meaning，再理解模型。</p></div></div>
+<div class="biology"><article class="panel"><strong class="symbol">T</strong><h3>Tumor cells</h3><p>腫瘤細胞會增長，也可能被 immune cells 殺死。M1 使用 power-law growth 與 saturation killing 描述這兩種力量。</p></article><article class="panel"><strong class="symbol">I</strong><h3>Tumor-infiltrating lymphocytes</h3><p>進入腫瘤區域的 lymphocytes。M1 中 I 由 specific T cells 供應，並以一定速率減少。</p></article><article class="panel"><strong class="symbol">S</strong><h3>Specific T cells</h3><p>對 tumor-associated antigen 產生反應的 T cells；透過 activation、proliferation 與 migration 改變其數量。</p></article><article class="panel"><strong class="symbol">N</strong><h3>Naive T cells</h3><p>尚未受到相應 antigen 刺激的 T cells。在此簡化模型中，activation 消耗 N 並增加 specific T cells。</p></article></div></section>
+<section id="model" class="section"><div class="section-top"><div><div class="kicker green">MATHEMATICAL MODEL</div><h2>M1 equations</h2></div></div><div class="panel model-panel"><div class="formula"><p>dT/dt = cρ T<sup>3/4</sup> − 0.001 k I T / (1 + I/571 + T/571)</p><p>dI/dt = S − 0.019 I</p><p>dS/dt = 0.0025 A N + A S − S</p><p>dN/dt = −0.0025 A N</p><p>A = T / (10<sup>7</sup> + T)</p></div><div><h3>Numerical assumptions</h3><ul><li>初始值：T = 1、I = S = 0、N = 10⁶。</li><li>Diagnosis threshold = 2.05 × 10⁹；death threshold = 3.16 × 10¹¹。</li><li>以 0.25 day RK4 積分，先模擬 diagnosis，再比較兩種治療情境。</li><li>此為根據 M1 equations 的獨立教育性實作，而非完整原論文的參數校準與個體預測。單一 trajectory 的腫瘤清除不等於 population cure fraction。</li></ul><p>原始模型參考：Creemers et al. (2023). <a href="https://doi.org/10.1038/s41467-023-37933-8" target="_blank" rel="noopener">Nature Communications (DOI)</a></p></div></div>
+</section>
+<footer><div><strong>My In Silico Laboratory</strong><p>W. J. Wang · December 2026</p></div><span>Personal research prototype · not clinical software</span></footer>
+</main><script>
+/* Independent educational numerical models; no patient-level predictions. */
+(function(root){
+'use strict';
+const M=30.4375;
+function rk4(y,h,f){
+ const add=(a,b,s)=>a.map((v,i)=>Math.max(0,v+s*b[i]));
+ const a=f(y),b=f(add(y,a,h/2)),c=f(add(y,b,h/2)),d=f(add(y,c,h));
+ return y.map((v,i)=>Math.max(0,v+h*(a[i]+2*b[i]+2*c[i]+d[i])/6));
+}
+function m1({rho=9.5,c=.6,k=12.15,delay=0,horizon=60,dt=.25,diagnosis=2.05e9,death=3.16e11}={}){
+ const f=(c,k)=>([T,I,S,N])=>{const signal=T/(1e7+T),a=.0025*signal*N;return [rho*c*T**.75-.001*k*I*T/(1+I/571+T/571),S-.019*I,a+signal*S-S,-a]};
+ let y=[1,0,0,1e6],t=0;
+ while(y[0]<diagnosis&&t<3652.5&&y[0]>=1){y=rk4(y,dt,f(1,1));t+=dt;}
+ if(y[0]<diagnosis)return {diagnosed:false,day:t,reason:y[0]<1?'腫瘤清除':'十年內未達 diagnosis threshold'};
+ const branch=(k)=>{
+  let v=y.slice(),d=0,points=[{t:0,T:v[0],I:v[1],S:v[2],N:v[3]}],status='追蹤結束',event=null,step=0;
+  while(d<horizon*M-1e-8){
+   let h=Math.min(dt,horizon*M-d);
+   if(d<delay*M&&d+h>delay*M)h=delay*M-d;
+   v=rk4(v,h,f(c,d>=delay*M?k:1));d+=h;step++;
+   if(v[0]<=1){status='模型腫瘤清除';event=d/M;}
+   else if(v[0]>=death){status='達 death threshold';event=d/M;}
+   if(step%Math.max(1,Math.round(M/8/dt))===0||event!==null||d>=horizon*M-1e-8)points.push({t:d/M,T:v[0],I:v[1],S:v[2],N:v[3]});
+   if(event!==null)break;
+  }
+  return {points,status,event,last:v};
+ };
+ return {diagnosed:true,day:t,baseline:y,control:branch(1),treatment:branch(k),death,diagnosis};
+}
+function survival({p0=.25,p1=.40,median=12,hr=.65,delay=4,horizon=60,dropout=0,alpha=.025,power=.8,step=.025}={}){
+ const h0=Math.log(2)/median;
+ const atm=t=>{
+   const sa0=Math.exp(-h0*t),sa1=Math.exp(-h0*(Math.min(t,delay)+hr*Math.max(0,t-delay)));
+   const s0=p0+(1-p0)*sa0,s1=p1+(1-p1)*sa1;
+   const f0=(1-p0)*sa0*h0,f1=(1-p1)*sa1*h0*(t<delay?1:hr);
+   const G=Math.exp(-dropout*t),r0=.5*s0*G,r1=.5*s1*G,r=r0+r1,b=r1/r;
+   return {t,s0,s1,sa0,sa1,f0,f1,r0,r1,drift:(r0*f1*.5*G-r1*f0*.5*G)/r,variance:b*(1-b)*.5*G*(f0+f1),tau:s1*f0-s0*f1,delta:s1-s0};
+ };
+ const n=Math.ceil(horizon/step),h=horizon/n;
+ let rmst0=0,rmst1=0,tau=0,drift=0,variance=0,points=[{...atm(0),tauCum:0,rmstDiff:0}];
+ for(let i=0;i<n;i++){
+   const t=i*h,mid=atm(t+h/2);
+   rmst0+=mid.s0*h;rmst1+=mid.s1*h;tau+=mid.tau*h;drift+=mid.drift*h;variance+=mid.variance*h;
+   if((i+1)%Math.max(1,Math.round(n/240))===0||i===n-1)points.push({...atm((i+1)*h),tauCum:tau,rmstDiff:rmst1-rmst0});
+ }
+ const z=1.95996398454+(.80===power?.8416212336:1.2815515655),zalpha=1.95996398454;
+ const total=drift< -1e-8&&variance>0?Math.ceil(z*z*variance/(drift*drift)/2)*2:null;
+ return {points,rmst0,rmst1,rmstDiff:rmst1-rmst0,tau,milestone:atm(horizon).delta,drift,variance,total,zalpha};
+}
+function erf(x){const s=x<0?-1:1; x=Math.abs(x);const t=1/(1+.3275911*x);return s*(1-(((((1.061405429*t-1.453152027)*t+1.421413741)*t-.284496736)*t+.254829592)*t)*Math.exp(-x*x));}
+function predictedPower(result,N){return result.variance>0?.5*(1+erf((-result.drift*Math.sqrt(N/result.variance)-result.zalpha)/Math.SQRT2)):null;}
+function calibration({mu=2.4,c=.69,sigma=.35,etaRef=2.029}={}){
+ const eta=mu+Math.log(c),match=Math.exp(etaRef-mu);
+ const density=Array.from({length:161},(_,i)=>{let x=-.5+i*.035;const d=a=>Math.exp(-.5*((x-a)/sigma)**2)/(sigma*Math.sqrt(2*Math.PI));return {x,selected:d(eta),reference:d(etaRef)};});
+ const ridge=Array.from({length:101},(_,i)=>{let x=1.5+i*.025;return {x,y:Math.exp(etaRef-x)}});
+ return {eta,match,density,ridge};
+}
+const api={m1,survival,calibration,predictedPower};if(typeof module!=='undefined'&&module.exports)module.exports=api;root.LabMath=api;
+})(globalThis);
+
+</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const base={rho:7.8,c:.6,k:12.15,delay:0,horizon:60};let state={...base},selected='T',result=null,frame=0;
+const desc=[['rho','Tumor growth ρ',5,16,.1,1,''],['c','Growth multiplier c',.3,1,.01,2,''],['k','Killing multiplier k',1,20,.05,2,''],['delay','ICI delay',0,18,.5,1,' months'],['horizon','Follow-up',12,120,6,0,' months']];
+$('controls').innerHTML=desc.map(([name,label,min,max,step,digits,unit])=>`<div class="control"><label for="${name}">${label}<output id="out-${name}">${state[name].toFixed(digits)}${unit}</output></label><input id="${name}" type="range" min="${min}" max="${max}" step="${step}" value="${state[name]}"><div class="range-label"><span>${min}</span><span>${max}</span></div></div>`).join('');
+for(const [name,,min,max,step,digits,unit] of desc)$(name).addEventListener('input',e=>{state[name]=Number(e.target.value);$('out-'+name).textContent=state[name].toFixed(digits)+unit;schedule();});
+$('reset').addEventListener('click',()=>{state={...base};for(const [name,,,,,digits,unit] of desc){$(name).value=state[name];$('out-'+name).textContent=state[name].toFixed(digits)+unit;}schedule();});
+document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{selected=b.dataset.view;document.querySelectorAll('[data-view]').forEach(t=>{const active=t===b;t.classList.toggle('active',active);t.setAttribute('aria-pressed',String(active));});schedule();}));
+function plot(canvas,q,view,h,dark=false){
+ const W=canvas.clientWidth,H=canvas.clientHeight,scale=Math.min(window.devicePixelRatio||1,2);
+ if(W<10||H<10)return;canvas.width=W*scale;canvas.height=H*scale;
+ const ctx=canvas.getContext('2d');ctx.scale(scale,scale);const pad={l:51,r:11,t:12,b:40};const pw=W-pad.l-pad.r,ph=H-pad.t-pad.b;
+ const tr=p=>Math.log10(Math.max(1,p[view]));const max=view==='T'?12:Math.max(1,Math.ceil(Math.max(...(q.diagnosed?[...q.control.points,...q.treatment.points].map(tr):[1]))));
+ const X=x=>pad.l+x/h*pw,Y=y=>pad.t+ph-y/max*ph;
+ const font=dark?'#c0ddd0':'#60766c',grid=dark?'#417067':'#dce7e0';
+ ctx.font='11px system-ui,sans-serif';ctx.fillStyle=font;ctx.strokeStyle=grid;ctx.lineWidth=1;ctx.textBaseline='middle';
+ for(let i=0;i<=4;i++){let y=max*i/4;ctx.beginPath();ctx.moveTo(pad.l,Y(y));ctx.lineTo(W-pad.r,Y(y));ctx.stroke();ctx.textAlign='right';ctx.fillText(Number(y.toFixed(1)),pad.l-6,Y(y));}
+ for(let i=0;i<=4;i++){let x=h*i/4;ctx.textAlign='center';ctx.fillText(Number(x.toFixed(1)),X(x),H-pad.b+13);}
+ ctx.fillText('Months since diagnosis',pad.l+pw/2,H-7);ctx.save();ctx.translate(12,pad.t+ph/2);ctx.rotate(-Math.PI/2);ctx.fillText('log₁₀ cell count',0,0);ctx.restore();
+ if(view==='T'){ctx.save();ctx.setLineDash([5,4]);ctx.strokeStyle=dark?'#d8a969':'#de9e62';ctx.lineWidth=1.4;ctx.beginPath();ctx.moveTo(pad.l,Y(Math.log10(3.16e11)));ctx.lineTo(W-pad.r,Y(Math.log10(3.16e11)));ctx.stroke();ctx.restore();}
+ if(!q.diagnosed){ctx.fillStyle=font;ctx.textAlign='center';ctx.fillText('Not diagnosed within model window',pad.l+pw/2,pad.t+ph/2);return;}
+ ctx.save();ctx.beginPath();ctx.rect(pad.l,pad.t,pw,ph);ctx.clip();
+ for(const [points,color] of [[q.control.points,dark?'#a7c4d5':'#567d9a'],[q.treatment.points,dark?'#a6e1c0':'#207b69']]){ctx.strokeStyle=color;ctx.lineWidth=2.8;ctx.lineJoin='round';ctx.lineCap='round';ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(X(p.t),Y(tr(p))):ctx.moveTo(X(p.t),Y(tr(p))));ctx.stroke();}
+ ctx.restore();
+}
+const hero=LabMath.m1(base);
+function render(){
+ result=LabMath.m1(state);plot($('chart'),result,selected,state.horizon);plot($('hero-chart'),hero,'T',base.horizon,true);$('threshold-legend').hidden=selected!=='T';
+ const format=(x)=>x===null?state.horizon+' mo':x.toFixed(2)+' mo';
+ const items=result.diagnosed?[['Diagnosis day',result.day.toFixed(1),'從 T=1 起算'],['Control',format(result.control.event),result.control.status],['Treatment',format(result.treatment.event),result.treatment.status]]:[['Model status','未診斷',result.reason]];
+ $('metrics').innerHTML=items.map(([name,value,note])=>`<div class="metric"><span>${name}</span><strong>${value}</strong><small>${note}</small></div>`).join('');
+ $('download').disabled=!result.diagnosed;
+}
+function schedule(){cancelAnimationFrame(frame);frame=requestAnimationFrame(render);}
+$('download').addEventListener('click',()=>{if(!result?.diagnosed)return;const rows=['group,months,T,I,S,N,rho,c,k,delay_months,followup_months'];for(const group of ['control','treatment'])for(const p of result[group].points)rows.push([group,p.t,p.T,p.I,p.S,p.N,state.rho,state.c,group==='control'?1:state.k,state.delay,state.horizon].join(','));const a=document.createElement('a'),u=URL.createObjectURL(new Blob([rows.join('\n')],{type:'text/csv;charset=utf-8'}));a.href=u;a.download='experiment-001-m1.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);});
+window.addEventListener('resize',schedule);render();
+
+</script>
+</body></html>
